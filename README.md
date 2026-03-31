@@ -36,7 +36,8 @@ Add dependency in your `pubspec.yaml`
 ```
 dependencies:
   flutter_progressive_time_picker:
-    path: ../flutter_progressive_time_picker
+    path: https://github.com/Excelsior-Technologies-Community/flutter_progressive_time_picker/tree/stage
+
 ```
 
 Then run:
